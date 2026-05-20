@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f6f8;
+  --foreground: #102847;
+  --color-background: #f4f6f8;
+  --color-foreground: #102847;
+  --color-primary: #163e6d;
+  --color-primary-strong: #0f2d50;
+  --color-accent: #d9c3a3;
+  --color-ink: #102847;
+  --color-muted: #5d6b80;
+  --color-subtle: #d8e0ea;
+  --color-panel: #eaf0f4;
+  --color-border: rgba(16, 40, 71, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+a,
+button {
+  transition-duration: 180ms;
+}
+
+::selection {
+  background: rgba(22, 62, 109, 0.16);
+}
+
+.font-serif {
+  font-family: Georgia, "Times New Roman", serif;
+}
